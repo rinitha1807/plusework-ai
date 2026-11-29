@@ -38,6 +38,10 @@ const Sidebar=()=>{
                 Pickups
             </NavLink>
 
+            <NavLink to="/crash" className={menuStyle}>
+                Crash
+            </NavLink>
+
         </div>
     )
 }
